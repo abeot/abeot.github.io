@@ -3,7 +3,8 @@ title: Albert Cao's Website
 desc: Homepage of Albert Cao's website.
 ---
 
-Hello! I'm Albert Cao, and I'm currently an incoming freshman at Harvard. 
+Hello! I'm Albert Cao, and I'm currently a incoming freshman at Harvard
+planning to concentrate in Mathematics and Computer Science as a double.
 
 Currently, my academic interests lie in math and computer science,
 where I used to be very involved in olympiads and competitions.

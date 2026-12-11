@@ -8,6 +8,8 @@ which essentially inserts a restaurant into an existing
 list by sort of doing a binary search. Without further ado,
 here's the list (places that I recommend):
 
+1. Carbone, New York. The branzino is amazing, as are the sauces.
+2. Gramercy Tavern, New York. Everything was great, especially the dessert.
 1. Zaytinya, DC. Great Mediterranean food, not heavy, leaves you feeling good. A pricey spot.
 2. Jaleo, DC. Great Spanish food, flavorful. Also a pricey spot.
 3. Georgetown Seafood, Georgetown, DC. The lobster roll and crab is great and tastes much better than regular seafood!
